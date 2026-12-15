@@ -6,9 +6,9 @@ sign-in with a Mandible account. No code from this repo runs on your machine.
 
 ## Grok Bot
 
-Install the **Mandible** plugin from the Grok Bot marketplace, then authorize your Mandible account when prompted.
+The plugin is not in the marketplace yet; it has been prepared for submission. Once it is listed, install **Mandible** from the marketplace and authorize your Mandible account when prompted.
 
-To try it locally before marketplace listing, clone this repository into `~/.cursor/plugins/local/mandible`, reload the window, and authenticate the `mandible` MCP server.
+Until then, install it locally: clone this repository into `~/.cursor/plugins/local/mandible`, reload the window, and authenticate the `mandible` MCP server. The manifest is `.cursor-plugin/plugin.json`, the layout Grok's plugin reference documents for Grok Build and Grok Bot plugins.
 
 ## Claude Code
 

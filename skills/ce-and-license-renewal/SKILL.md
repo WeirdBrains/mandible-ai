@@ -38,6 +38,6 @@ Do not call or invent any other credential or write tools.
 
 ## Handling missing tools or empty results
 
-- **Tools unavailable**: `get_renewal_readiness`, `list_expiring_credentials`, and `get_ce_summary` are only exposed when the Mandible credential vault feature is enabled for the server. If these tools are not available in the connected `mandible` MCP server, tell the user plainly that credential and CE tools are not currently enabled on their Mandible connection, and suggest checking their Mandible account or contacting support at `https://mandible.io/support`.
+- **Tools unavailable**: if `get_renewal_readiness`, `list_expiring_credentials`, or `get_ce_summary` is not offered by the connected `mandible` MCP server, tell the user plainly that the credential and CE tools are not available on their Mandible connection right now, and suggest reconnecting or contacting support at `https://mandible.io/support`. Do not guess at the reason.
 - **Not authenticated**: if the server returns an authentication error, tell the user to sign in to their Mandible account through the plugin's OAuth flow and try again.
 - **Empty results**: if a tool returns no licenses, no expiring credentials, or zero CE hours, state that plainly without guessing or filling in requirements. Suggest verifying that their credentials and CE records are entered in Mandible.
