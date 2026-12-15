@@ -1,0 +1,21 @@
+{
+  "name": "mandible",
+  "version": "1.0.0",
+  "description": "The dentist's cockpit. Read your own Mandible licenses, credentials, CE hours, spaces and events. Read-only.",
+  "author": {
+    "name": "Mandible, Inc."
+  },
+  "homepage": "https://mandible.io",
+  "repository": "https://github.com/WeirdBrains/mandible-ai",
+  "license": "MIT",
+  "keywords": [
+    "dentistry",
+    "licensing",
+    "continuing-education",
+    "credentials",
+    "mcp"
+  ],
+  "logo": "plugins/mandible/logo.png",
+  "skills": "./skills/",
+  "mcpServers": "./mcp.json"
+}
