@@ -1,8 +1,14 @@
 # Mandible for AI assistants
 
 Mandible is the dentist's cockpit: an everything app for dentistry. This repo connects your Mandible records to
-Claude Code and Gemini CLI. The server is Mandible's hosted MCP server at `https://api.mandible.io/mcp/listed`: read-only, your own records only, OAuth
+Grok Bot, Claude Code, and Gemini CLI. The server is Mandible's hosted MCP server at `https://api.mandible.io/mcp/listed`: read-only, your own records only, OAuth
 sign-in with a Mandible account. No code from this repo runs on your machine.
+
+## Grok Bot
+
+Install the **Mandible** plugin from the Grok Bot marketplace, then authorize your Mandible account when prompted.
+
+To try it locally before marketplace listing, clone this repository into `~/.cursor/plugins/local/mandible`, reload the window, and authenticate the `mandible` MCP server.
 
 ## Claude Code
 
